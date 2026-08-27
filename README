@@ -1,78 +1,136 @@
-# 📊 Exam Scores Analysis Using Exploratory Data Analysis and Feature Engineering
+Exam Scores Analysis Using Exploratory Data Analysis and Feature Engineering
+Project Overview
 
-## 📌 Project Overview
+This project analyzes student exam scores and study habits to understand factors related to final academic performance.
 
-This project analyzes student examination scores and study habits using **Exploratory Data Analysis (EDA)** and **Feature Engineering**.
+The project uses Exploratory Data Analysis (EDA), data cleaning, visualization, correlation analysis, and feature engineering to analyze the dataset.
 
-The objective is to inspect a numerical dataset, identify data-quality issues, clean the data, visualize score distributions and relationships, analyze correlations, create new features, and separate the input features from the target variable.
+This project was completed as part of the Learn Depth Academy – Track 1 Internship.
 
-This project was completed as part of **Learn Depth Academy – Track 1 Internship**.
+Dataset
 
----
+The dataset used is 07_exam_scores.csv.
 
-## 🎯 Problem Statement
+It contains the following columns:
 
-Analyze student subject scores and study habits to understand final academic performance.
+math_score – Student's Mathematics score
+science_score – Student's Science score
+english_score – Student's English score
+study_hours – Number of hours spent studying
+final_score – Student's final score
+Objectives
 
-The dataset contains information about:
+The main objectives of this project are:
 
-- Mathematics scores
-- Science scores
-- English scores
-- Study hours
-- Final scores
+Inspect the dataset.
+Identify missing values and duplicate rows.
+Detect scores above 100 and negative scores.
+Detect study-hour outliers.
+Visualize subject-score and final-score distributions.
+Analyze subject scores against final score.
+Analyze study hours against final score.
+Create a correlation heatmap.
+Clean the dataset.
+Create average_subject_score.
+Create total_subject_score.
+Create an additional result feature.
+Separate features (X) and target (y).
+Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Jupyter Notebook / Google Colab
+Data Analysis
 
-The project focuses on identifying common data-quality problems and preparing the dataset for further machine learning analysis.
+The following analysis was performed:
 
----
+Dataset inspection
+Missing-value analysis
+Duplicate detection
+Invalid-value detection
+Outlier detection using boxplots
+Score distribution analysis using histograms
+Relationship analysis using scatter plots
+Correlation analysis using a heatmap
+Data Cleaning
 
-## 📂 Dataset
+The following cleaning operations were performed:
 
-**Dataset:** `07_exam_scores.csv`
+Removed duplicate rows.
+Identified invalid scores.
+Converted scores below 0 or above 100 into missing values.
+Identified and handled negative study hours.
+Filled missing input values using median values.
+Removed rows where the target final_score was missing.
+Verified the cleaned dataset.
+Feature Engineering
 
-### Columns
+Three additional features were created.
 
-| Column | Description |
-|---|---|
-| `math_score` | Student's Mathematics score |
-| `science_score` | Student's Science score |
-| `english_score` | Student's English score |
-| `study_hours` | Number of hours spent studying |
-| `final_score` | Student's final academic score |
+Average Subject Score
 
-The original dataset contains **1,020 rows and 5 columns**.
+The average of Mathematics, Science, and English scores.
 
----
+Total Subject Score
 
-## 🛠️ Technologies Used
+The total of Mathematics, Science, and English scores.
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook / Google Colab
+Result
 
----
+A Pass/Fail feature was created based on the final score.
 
-## 🔍 Exploratory Data Analysis
+Students with a final score above 50 are considered Pass, otherwise Fail.
 
-The following EDA tasks were performed:
+Features and Target
 
-### 1. Dataset Inspection
+The target variable is:
 
-The dataset was inspected using:
+final_score
 
-- `head()`
-- `tail()`
-- `shape`
-- `info()`
-- `describe()`
-- Data type inspection
+The features used for analysis are:
 
-### 2. Missing Value Analysis
+math_score
+science_score
+english_score
+study_hours
+average_subject_score
+total_subject_score
 
-Missing values were identified using:
+The result feature was not included when preparing X for predicting final_score, because it is derived directly from the target.
 
-```python
-df.isnull().sum()
+Project Files
+EDA_AND_FE.ipynb – Complete Python notebook containing code, analysis, outputs, and visualizations.
+07_exam_scores.csv – Original dataset.
+cleaned_exam_scores.csv – Cleaned dataset.
+README.md – Project documentation.
+Learning Outcomes
+
+Through this project, I learned:
+
+Exploratory Data Analysis
+Data inspection using Pandas
+Handling missing values
+Duplicate detection
+Invalid-value detection
+Outlier detection
+Data visualization
+Histograms
+Scatter plots
+Boxplots
+Correlation analysis
+Data cleaning
+Feature engineering
+Creating new features
+Separating features and target variables
+Basic data preprocessing for Machine Learning
+Author
+
+Kishore G
+
+Bachelor of Engineering – Computer Science and Engineering
+
+Internship
+
+Learn Depth Academy – Track 1 Internship
