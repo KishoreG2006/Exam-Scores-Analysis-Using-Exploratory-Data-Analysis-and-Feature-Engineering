@@ -1,0 +1,78 @@
+# 📊 Exam Scores Analysis Using Exploratory Data Analysis and Feature Engineering
+
+## 📌 Project Overview
+
+This project analyzes student examination scores and study habits using **Exploratory Data Analysis (EDA)** and **Feature Engineering**.
+
+The objective is to inspect a numerical dataset, identify data-quality issues, clean the data, visualize score distributions and relationships, analyze correlations, create new features, and separate the input features from the target variable.
+
+This project was completed as part of **Learn Depth Academy – Track 1 Internship**.
+
+---
+
+## 🎯 Problem Statement
+
+Analyze student subject scores and study habits to understand final academic performance.
+
+The dataset contains information about:
+
+- Mathematics scores
+- Science scores
+- English scores
+- Study hours
+- Final scores
+
+The project focuses on identifying common data-quality problems and preparing the dataset for further machine learning analysis.
+
+---
+
+## 📂 Dataset
+
+**Dataset:** `07_exam_scores.csv`
+
+### Columns
+
+| Column | Description |
+|---|---|
+| `math_score` | Student's Mathematics score |
+| `science_score` | Student's Science score |
+| `english_score` | Student's English score |
+| `study_hours` | Number of hours spent studying |
+| `final_score` | Student's final academic score |
+
+The original dataset contains **1,020 rows and 5 columns**.
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / Google Colab
+
+---
+
+## 🔍 Exploratory Data Analysis
+
+The following EDA tasks were performed:
+
+### 1. Dataset Inspection
+
+The dataset was inspected using:
+
+- `head()`
+- `tail()`
+- `shape`
+- `info()`
+- `describe()`
+- Data type inspection
+
+### 2. Missing Value Analysis
+
+Missing values were identified using:
+
+```python
+df.isnull().sum()
